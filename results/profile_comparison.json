@@ -1,0 +1,66 @@
+{
+    "best_profile": "conical",
+    "best_reflectance": 0.0002993615483822404,
+    "all_results": {
+        "parabolic": {
+            "parameters": {
+                "height": 2.5038142208865467e-07,
+                "period": 2.768583109791719e-07,
+                "base_width": 2.1943478750090257e-07,
+                "rms_roughness": 2.13163725221709e-09,
+                "interface_roughness": 3.662757979286151e-09,
+                "refractive_index": 1.4047273765875277,
+                "extinction_coefficient": 0.0014983673044994279,
+                "substrate_index": 3.497261066084712,
+                "profile_type": "parabolic"
+            },
+            "reflectance": 0.0010867017077801897
+        },
+        "conical": {
+            "parameters": {
+                "height": 2.8152946871686197e-07,
+                "period": 2.608597842062053e-07,
+                "base_width": 1.9174110031487792e-07,
+                "rms_roughness": 3.332646862824382e-09,
+                "interface_roughness": 1.3595961020010485e-09,
+                "refractive_index": 1.4675230342807255,
+                "extinction_coefficient": 0.004743093667606337,
+                "substrate_index": 3.464640586404151,
+                "profile_type": "conical",
+                "manufacturing_method": "Interference lithography or soft lithography (cost-effective for large area)",
+                "manufacturing_yield": 87.8280837518179
+            },
+            "reflectance": 0.0002993615483822404
+        },
+        "gaussian": {
+            "parameters": {
+                "height": 2.606834872074702e-07,
+                "period": 2.8068123270603597e-07,
+                "base_width": 2.1938149623585378e-07,
+                "rms_roughness": 2.022376011087789e-09,
+                "interface_roughness": 3.000184493206802e-09,
+                "refractive_index": 1.4012767486235564,
+                "extinction_coefficient": 0.0026916414218855164,
+                "substrate_index": 3.50324982368158,
+                "profile_type": "gaussian"
+            },
+            "reflectance": 0.0012935875403779075
+        },
+        "quintic": {
+            "parameters": {
+                "height": 2.7007801185255066e-07,
+                "period": 2.925763955956084e-07,
+                "base_width": 2.2512192872813525e-07,
+                "rms_roughness": 2.04189209013252e-09,
+                "interface_roughness": 1.1716243543002358e-09,
+                "refractive_index": 1.4067070494775753,
+                "extinction_coefficient": 0.002483164449914494,
+                "substrate_index": 3.5140006307902776,
+                "profile_type": "quintic"
+            },
+            "reflectance": 0.001891443567017201
+        }
+    },
+    "material_volume_m3": 2.709712005540634e-21,
+    "timestamp": "2025-08-11T18:43:11.674894"
+}
